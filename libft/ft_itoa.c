@@ -6,20 +6,20 @@
 /*   By: pahenriq <pahenriq@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/31 19:30:08 by pahenriq          #+#    #+#             */
-/*   Updated: 2026/05/31 20:47:52 by pahenriq         ###   ########.fr       */
+/*   Updated: 2026/08/02 16:25:25 by pahenriq         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t	ft_cnt_num_char(long n)
+size_t	ft_cnt_num_char(long n)
 {
 	if (n <= 9)
 		return (1);
 	return (1 + ft_cnt_num_char(n / 10));
 }
 
-static void	ft_alloc_num(char *str, long n, int *i)
+void	ft_alloc_num(char *str, long n, int *i)
 {
 	if (n <= 9)
 	{
