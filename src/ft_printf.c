@@ -6,12 +6,11 @@
 /*   By: pahenriq <pahenriq@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/19 14:25:00 by pahenriq          #+#    #+#             */
-/*   Updated: 2026/07/19 14:25:00 by pahenriq         ###   ########.fr       */
+/*   Updated: 2026/08/02 14:31:42 by pahenriq         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../includes/ft_printf.h"
-#include <unistd.h>
 
 int	ft_printf(const char *format, ...)
 {

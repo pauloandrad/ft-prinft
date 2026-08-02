@@ -6,22 +6,17 @@
 /*   By: pahenriq <pahenriq@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/19 15:55:00 by pahenriq          #+#    #+#             */
-/*   Updated: 2026/07/19 16:05:00 by pahenriq         ###   ########.fr       */
+/*   Updated: 2026/08/02 14:34:42 by pahenriq         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft/libft.h"
-#include <stdarg.h>
-#include <stdlib.h>
-#include <stdint.h>
+#include "../includes/ft_printf.h"
 
-char	*ft_utoa_base(unsigned long n, int base, const char *charset);
-
-int	ft_handler_p(va_list *args)
+int	handler_p(va_list *args)
 {
-	void			*ptr;
-	char			*str;
-	int				count;
+	void	*ptr;
+	char	*str;
+	int		count;
 
 	ptr = va_arg(*args, void *);
 	if (!ptr)
@@ -30,7 +25,7 @@ int	ft_handler_p(va_list *args)
 		return (5);
 	}
 	ft_putstr_fd("0x", 1);
-	str = ft_utoa_base((uintptr_t)ptr, 16, "0123456789abcdef");
+	str = ft_utoa_base((unsigned long)ptr, 16, "0123456789abcdef");
 	if (!str)
 		return (2);
 	count = 2 + ft_strlen(str);
